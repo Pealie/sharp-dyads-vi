@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "levinson-1974",
+    "track": "critical-line",
+    "scoreDecimal": "0.333333333333333333333333333333",
+    "exactRational": null
+  },
+  {
+    "id": "conrey-1989",
+    "track": "critical-line",
+    "scoreDecimal": "0.400000000000000000000000000000",
+    "exactRational": null
+  },
+  {
+    "id": "przz-2020",
+    "track": "critical-line",
+    "scoreDecimal": "0.416666666666666666666666666667",
+    "exactRational": null
+  },
+  {
+    "id": "anthropic-2026-montgomery-taylor",
+    "track": "critical-line",
+    "scoreDecimal": "0.672500703679411645734379790803",
+    "exactRational": null
+  },
+  {
+    "id": "attempt-002",
+    "track": "critical-line",
+    "scoreDecimal": "0.672852500000000000000000000000",
+    "exactRational": {
+      "numerator": "269141",
+      "denominator": "400000"
+    }
+  },
+  {
+    "id": "five-point-pyramid",
+    "track": "critical-line",
+    "scoreDecimal": "0.672887850000000000000000000000",
+    "exactRational": {
+      "numerator": "13457757",
+      "denominator": "20000000"
+    }
+  },
+  {
+    "id": "attempt-005",
+    "track": "critical-line",
+    "scoreDecimal": "0.672912000000000000000000000000",
+    "exactRational": {
+      "numerator": "42057",
+      "denominator": "62500"
+    }
+  },
+  {
+    "id": "five-point-pyramid-2",
+    "track": "critical-line",
+    "scoreDecimal": "0.672914310000000000000000000000",
+    "exactRational": {
+      "numerator": "67291431",
+      "denominator": "100000000"
+    }
+  },
+  {
+    "id": "weighted-five-point-pyramid",
+    "track": "critical-line",
+    "scoreDecimal": "0.672985380000000000000000000000",
+    "exactRational": {
+      "numerator": "33649269",
+      "denominator": "50000000"
+    }
+  },
+  {
+    "id": "attempt-009",
+    "track": "critical-line",
+    "scoreDecimal": "0.673042300000000000000000000000",
+    "exactRational": {
+      "numerator": "6730423",
+      "denominator": "10000000"
+    }
+  },
+  {
+    "id": "six-point-convex-basins",
+    "track": "critical-line",
+    "scoreDecimal": "0.673101320000000000000000000000",
+    "exactRational": {
+      "numerator": "16827533",
+      "denominator": "25000000"
+    }
+  },
+  {
+    "id": "six-point-convex-basins-2",
+    "track": "critical-line",
+    "scoreDecimal": "0.673116490000000000000000000000",
+    "exactRational": {
+      "numerator": "67311649",
+      "denominator": "100000000"
+    }
+  },
+  {
+    "id": "attempt-010",
+    "track": "critical-line",
+    "scoreDecimal": "0.673154100000000000000000000000",
+    "exactRational": {
+      "numerator": "6731541",
+      "denominator": "10000000"
+    }
+  },
+  {
+    "id": "six-point-window",
+    "track": "critical-line",
+    "scoreDecimal": "0.673167470000000000000000000000",
+    "exactRational": {
+      "numerator": "67316747",
+      "denominator": "100000000"
+    }
+  },
+  {
+    "id": "attempt-012",
+    "track": "critical-line",
+    "scoreDecimal": "0.673316600000000000000000000000",
+    "exactRational": {
+      "numerator": "6733166",
+      "denominator": "10000000"
+    }
+  },
+  {
+    "id": "six-point-optimised-window",
+    "track": "critical-line",
+    "scoreDecimal": "0.673369430000000000000000000000",
+    "exactRational": {
+      "numerator": "67336943",
+      "denominator": "100000000"
+    }
+  },
+  {
+    "id": "seven-point-optimised-window",
+    "track": "critical-line",
+    "scoreDecimal": "0.673429810000000000000000000000",
+    "exactRational": {
+      "numerator": "67342981",
+      "denominator": "100000000"
+    }
+  },
+  {
+    "id": "attempt-013",
+    "track": "critical-line",
+    "scoreDecimal": "0.673430200000000000000000000000",
+    "exactRational": {
+      "numerator": "6734302",
+      "denominator": "10000000"
+    }
+  },
+  {
+    "id": "attempt-014",
+    "track": "critical-line",
+    "scoreDecimal": "0.673481200000000000000000000000",
+    "exactRational": {
+      "numerator": "6734812",
+      "denominator": "10000000"
+    }
+  },
+  {
+    "id": "dani-bound-2026",
+    "track": "critical-line",
+    "scoreDecimal": "0.673482400000000000000000000000",
+    "exactRational": {
+      "numerator": "6734824",
+      "denominator": "10000000"
+    }
+  },
+  {
+    "id": "attempt-015",
+    "track": "critical-line",
+    "scoreDecimal": "0.673483200000000000000000000000",
+    "exactRational": {
+      "numerator": "6734832",
+      "denominator": "10000000"
+    }
+  },
+  {
+    "id": "attempt-016",
+    "track": "critical-line",
+    "scoreDecimal": "0.673501500000000000000000000000",
+    "exactRational": {
+      "numerator": "6735015",
+      "denominator": "10000000"
+    }
+  },
+  {
+    "id": "master-of-puppets",
+    "track": "critical-line",
+    "scoreDecimal": "0.673547805029767868251581865982",
+    "exactRational": {
+      "numerator": "66812491",
+      "denominator": "99194876"
+    }
+  },
+  {
+    "id": "shi-exact-window-refinement-2026",
+    "track": "critical-line",
+    "scoreDecimal": "0.673547805541891095261815741369",
+    "exactRational": {
+      "numerator": "15184657057",
+      "denominator": "22544290000"
+    }
+  },
+  {
+    "id": "master-of-puppets2",
+    "track": "critical-line",
+    "scoreDecimal": "0.673547805591161732991127485254",
+    "exactRational": {
+      "numerator": "167031227639218487",
+      "denominator": "247987190000000000"
+    }
+  },
+  {
+    "id": "attempt-020",
+    "track": "critical-line",
+    "scoreDecimal": "0.673547997925698658188502053809",
+    "exactRational": {
+      "numerator": "167025220139218487",
+      "denominator": "247978200000000000"
+    }
+  },
+  {
+    "id": "master-of-puppets3",
+    "track": "critical-line",
+    "scoreDecimal": "0.673547998068810556345035683851",
+    "exactRational": {
+      "numerator": "6424046928501143",
+      "denominator": "9537623075000000"
+    }
+  },
+  {
+    "id": "shi-anchor-variance-refinement-2026",
+    "track": "critical-line",
+    "scoreDecimal": "0.673548002957895184345917669536",
+    "exactRational": {
+      "numerator": "668100880564118872522651",
+      "denominator": "991912792600000000000000"
+    }
+  },
+  {
+    "id": "attempt-021",
+    "track": "critical-line",
+    "scoreDecimal": "0.673570002818410306551451450964",
+    "exactRational": {
+      "numerator": "166950417639218487",
+      "denominator": "247859045000000000"
+    }
+  },
+  {
+    "id": "master-of-puppets4",
+    "track": "critical-line",
+    "scoreDecimal": "0.673570008600517227066544444712",
+    "exactRational": {
+      "numerator": "667801670564118872522651",
+      "denominator": "991436171500000000000000"
+    }
+  },
+  {
+    "id": "lixiang90-nine-point-refinement",
+    "track": "critical-line",
+    "scoreDecimal": "0.673570008667708719595754467355",
+    "exactRational": {
+      "numerator": "39282451209654051457408555553",
+      "denominator": "58319774788300000000000000000"
+    }
+  },
+  {
+    "id": "attempt-022",
+    "track": "critical-line",
+    "scoreDecimal": "0.673570123928459234254697129464",
+    "exactRational": {
+      "numerator": "21541989373036092662021",
+      "denominator": "31981806507980000000000"
+    }
+  },
+  {
+    "id": "master-of-puppets5",
+    "track": "critical-line",
+    "scoreDecimal": "0.673570123928460303697174344358",
+    "exactRational": {
+      "numerator": "834752088205148593469931805501689594457",
+      "denominator": "1239295002184223036525000000000000000000"
+    }
+  },
+  {
+    "id": "attempt--023",
+    "track": "critical-line",
+    "scoreDecimal": "0.673581184234337738674741230210",
+    "exactRational": {
+      "numerator": "2136937569805180399283194820575104",
+      "denominator": "3172501874787736772653167724609375"
+    }
+  },
+  {
+    "id": "ajp88-reweighted-nine-point",
+    "track": "critical-line",
+    "scoreDecimal": "0.673581220187184030948043414065",
+    "exactRational": {
+      "numerator": "834739413205148593469931805501689594457",
+      "denominator": "1239255769294131601825000000000000000000"
+    }
+  },
+  {
+    "id": "attempt-024",
+    "track": "critical-line",
+    "scoreDecimal": "0.673581307708495341262117221906",
+    "exactRational": {
+      "numerator": "34191001116882886388531117129201664",
+      "denominator": "50760020691785094633026544189453125"
+    }
+  },
+  {
+    "id": "ajp88-s1r-window-nine-point",
+    "track": "critical-line",
+    "scoreDecimal": "0.673587172422865894735527202020",
+    "exactRational": {
+      "numerator": "3337839445884019172184136761695440236797",
+      "denominator": "4955319196293399255150000000000000000000"
+    }
+  },
+  {
+    "id": "critical-strip-exclusion-attempt-1",
+    "track": "critical-line",
+    "scoreDecimal": "0.673587173310297059918152909095",
+    "exactRational": {
+      "numerator": "3337839448633819172184136761695440236797",
+      "denominator": "4955319193847235264050000000000000000000"
+    }
+  },
+  {
+    "id": "lixiang90-single-exception-overlap-20261018",
+    "track": "critical-line",
+    "scoreDecimal": "0.673587173312944342020759392480",
+    "exactRational": {
+      "numerator": "3337839448633819172184136761695440236797",
+      "denominator": "4955319193827760237900000000000000000000"
+    }
+  },
+  {
+    "id": "ajp88-w9a2-window-nine-point",
+    "track": "critical-line",
+    "scoreDecimal": "0.673591697303412986717994468006",
+    "exactRational": {
+      "numerator": "3337881639516708570682858853672166187793",
+      "denominator": "4955348548503844558750000000000000000000"
+    }
+  },
+  {
+    "id": "attempt-030",
+    "track": "critical-line",
+    "scoreDecimal": "0.673591770245738332299780842385",
+    "exactRational": {
+      "numerator": "2187514111273670128882891873424900096",
+      "denominator": "3247536873076144967761579035576953125"
+    }
+  },
+  {
+    "id": "lixiang90-w9a2-hw-rounding-v12-20261021",
+    "track": "critical-line",
+    "scoreDecimal": "0.673591770245738332299780842385",
+    "exactRational": {
+      "numerator": "10937570556368350644414459367124615168",
+      "denominator": "16237684365380724838807895177884765625"
+    }
+  },
+  {
+    "id": "lixiang90-w9a2-point-center-v16-20261021",
+    "track": "critical-line",
+    "scoreDecimal": "0.673591770347778294402523620032",
+    "exactRational": {
+      "numerator": "5468785278184175322207229683562307584",
+      "denominator": "8118842181460468609667905735697265625"
+    }
+  },
+  {
+    "id": "attempt-031",
+    "track": "critical-line",
+    "scoreDecimal": "0.673600555584147362440720136740",
+    "exactRational": {
+      "numerator": "427271048021647188036337931580422111808768",
+      "denominator": "634309227448776561430125697620086669921875"
+    }
+  },
+  {
+    "id": "master-of-puppets6",
+    "track": "critical-line",
+    "scoreDecimal": "0.673600555584147362440720136740",
+    "exactRational": {
+      "numerator": "58987908612462284494349855592314158679645234516438349025612654260768856563313361607134169248324623825007433319832062439994237046375344239184440993748764458485636731210387942901195987077978282921428808",
+      "denominator": "87571051008572708229924696424289752272468109314932861522590792816928281812164242305696549289828669076328438208246427026414887827022048813173386260086069387081188662271810766930352410523661850813809055"
+    }
+  },
+  {
+    "id": "attempt-032",
+    "track": "critical-line",
+    "scoreDecimal": "0.673600764507257397853295271394",
+    "exactRational": {
+      "numerator": "13352209902560743456237498396387948650328",
+      "denominator": "19822141847371502332293849542083740234375"
+    }
+  },
+  {
+    "id": "ajp88-ra-window-nine-point",
+    "track": "critical-line",
+    "scoreDecimal": "0.673601151492093332650021101259",
+    "exactRational": {
+      "numerator": "1669044344675499575055516274525441801367",
+      "denominator": "2477793188117925391575000000000000000000"
+    }
+  },
+  {
+    "id": "rishikhan-ten-point-certificate",
+    "track": "critical-line",
+    "scoreDecimal": "0.673638706344563701676735239271",
+    "exactRational": {
+      "numerator": "427087268273684578806621164366783516828288",
+      "denominator": "634000487577729869848042199009857177734375"
+    }
+  },
+  {
+    "id": "beiyi-ten-hw-floor42",
+    "track": "critical-line",
+    "scoreDecimal": "0.673638706344563701676735239271",
+    "exactRational": {
+      "numerator": "10677181706842114470165529109169587920708528",
+      "denominator": "15850012189443246746201054975246429443359375"
+    }
+  },
+  {
+    "id": "beiyi-ten-raise-c",
+    "track": "critical-line",
+    "scoreDecimal": "0.673638706661668668309739930008",
+    "exactRational": {
+      "numerator": "10677181706842114470165529109169587920708528",
+      "denominator": "15850012181982099492098184266895294189453125"
+    }
+  },
+  {
+    "id": "beiyi-ten-releaf10",
+    "track": "critical-line",
+    "scoreDecimal": "0.673638708284922027211999924623",
+    "exactRational": {
+      "numerator": "21354363413684228940331058218339175841417056",
+      "denominator": "31700024287577301388751104587551116943359375"
+    }
+  },
+  {
+    "id": "beiyi-ten-strongcover-t014",
+    "track": "critical-line",
+    "scoreDecimal": "0.673638842664358872953956820071",
+    "exactRational": {
+      "numerator": "10677181706842114470165529109169587920708528",
+      "denominator": "15850008981982099492098184266895294189453125"
+    }
+  },
+  {
+    "id": "knausgard-ten-hw50-order36",
+    "track": "critical-line",
+    "scoreDecimal": "0.673638842664358872953956820071",
+    "exactRational": {
+      "numerator": "13346477133552643087706911386461984900885759775221",
+      "denominator": "19812511227477624365122730333619117736816406250000"
+    }
+  },
+  {
+    "id": "beiyi-ten-d250-t022",
+    "track": "critical-line",
+    "scoreDecimal": "0.673638876665040004721950996645",
+    "exactRational": {
+      "numerator": "970652882440192224560502646288144356428048",
+      "denominator": "1440909834725645408372562206081390380859375"
+    }
+  },
+  {
+    "id": "knausgard-d250-hw50",
+    "track": "critical-line",
+    "scoreDecimal": "0.673638876665040004721950996645",
+    "exactRational": {
+      "numerator": "13346477133552643087706911386461984900885759775221",
+      "denominator": "19812510227477624365122730333619117736816406250000"
+    }
+  },
+  {
+    "id": "beiyi-ten-d400-t024",
+    "track": "critical-line",
+    "scoreDecimal": "0.673638978667103993490904752041",
+    "exactRational": {
+      "numerator": "10677181706842114470165529109169587920708528",
+      "denominator": "15850005781982099492098184266895294189453125"
+    }
+  },
+  {
+    "id": "knausgard-ten-win10-lp",
+    "track": "critical-line",
+    "scoreDecimal": "0.673639287955244058993397664145",
+    "exactRational": {
+      "numerator": "33366251109982218737921064894121261303861213265473",
+      "denominator": "49531331836748571742426383080768585205078125000000"
+    }
+  },
+  {
+    "id": "beiyi-ten-parent-cover-t039",
+    "track": "critical-line",
+    "scoreDecimal": "0.673639288166603967358714355985",
+    "exactRational": {
+      "numerator": "1450706565044040550311260940539809753291817356651",
+      "denominator": "2153536158783620236840259201407432556152343750000"
+    }
+  },
+  {
+    "id": "bakken-ten-hw-one-unit",
+    "track": "critical-line",
+    "scoreDecimal": "0.673639288166603967358714355985",
+    "exactRational": {
+      "numerator": "66732501992025865314318003264831248651423598405947",
+      "denominator": "99062663304046530894651923264741897583007812500000"
+    }
+  },
+  {
+    "id": "critical-line-669-800",
+    "track": "critical-line",
+    "scoreDecimal": "0.836250000000000000000000000000",
+    "exactRational": {
+      "numerator": "669",
+      "denominator": "800"
+    }
+  },
+  {
+    "id": "knausgard-rh-gd1-floor",
+    "track": "critical-line",
+    "scoreDecimal": "0.836250349100000000000000000000",
+    "exactRational": {
+      "numerator": "8362503491",
+      "denominator": "10000000000"
+    }
+  },
+  {
+    "id": "distinct-multiplicity-surplus",
+    "track": "critical-line",
+    "scoreDecimal": "0.836819644083301983679357177992",
+    "exactRational": {
+      "numerator": "165795165296072396208969926529573146234431410905947",
+      "denominator": "198125326608093061789303846529483795166015625000000"
+    }
+  },
+  {
+    "id": "all-distinct-spacing",
+    "track": "critical-line",
+    "scoreDecimal": "0.837588019895826137652299827441",
+    "exactRational": {
+      "numerator": "55577500664008621771439334421610416217141199468649",
+      "denominator": "66354221101348843631550641088247299194335937500000"
+    }
+  },
+  {
+    "id": "ajp88-distinct-spacing-hw-pi46",
+    "track": "critical-line",
+    "scoreDecimal": "0.837588019895826137652299827441",
+    "exactRational": {
+      "numerator": "83366250996012932657159001632415624325711799211593",
+      "denominator": "99531331652023265447325961632370948791503906250000"
+    }
+  },
+  {
+    "id": "knausgard-rh-third-moment-quartic",
+    "track": "critical-line",
+    "scoreDecimal": "0.842778850143325474213352473438",
+    "exactRational": {
+      "numerator": "504678117694414992253315078804551328482467",
+      "denominator": "598826272881181027171250673799386945725202"
+    }
+  },
+  {
+    "id": "devine-retained-pair-quartic",
+    "track": "critical-line",
+    "scoreDecimal": "0.842779515794000000000000000000",
+    "exactRational": {
+      "numerator": "421389757897",
+      "denominator": "500000000000"
+    }
+  },
+  {
+    "id": "ajp88-retained-pair-shift",
+    "track": "critical-line",
+    "scoreDecimal": "0.842779579148564930131886845553",
+    "exactRational": {
+      "numerator": "8427795791485649301318868455531674111463156143308779484174389789796506780197904349680110277543279933",
+      "denominator": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "devine-retained-pair-optimal-shift",
+    "track": "critical-line",
+    "scoreDecimal": "0.842779579148564930131886845553",
+    "exactRational": {
+      "numerator": "81806448634231243213207114398151692687616232961475012343058215498853552130517162480396918499201560806105961440847562279763375988997950998926132384206252174731664406623998045846476201067832221169611246",
+      "denominator": "97067430984597251508509409873930136130947203990684779270311008831067874938033338957721169163607147105580744741532035673422583265043311509074301311573023826815257759955626299991345133727440206817535533"
+    }
+  },
+  {
+    "id": "beiyi-octic-retained-pair-shift",
+    "track": "critical-line",
+    "scoreDecimal": "0.842779583296114400000000000000",
+    "exactRational": {
+      "numerator": "1053474479120143",
+      "denominator": "1250000000000000"
+    }
+  },
+  {
+    "id": "devine-octic-fourier-overlap",
+    "track": "critical-line",
+    "scoreDecimal": "0.842779629142205278207490653821",
+    "exactRational": {
+      "numerator": "1020304099904737317502771060066281400710517377888202507813724305351258712983728999493328031671265274371389554930698369219595158203176041963779005044574073618954552724117015852591933110858270717598053",
+      "denominator": "1210641625193550671812160709711738649869520298587107385166795591990664862309074621404246962372691539912675295520807403174650672340876686857651951734417240394711392995548061966880124166410980261141011"
+    }
+  },
+  {
+    "id": "beiyi-octic-joint-overlap",
+    "track": "critical-line",
+    "scoreDecimal": "0.842779634930000000000000000000",
+    "exactRational": {
+      "numerator": "84277963493",
+      "denominator": "100000000000"
+    }
+  },
+  {
+    "id": "devine-degree32-retained-pair",
+    "track": "critical-line",
+    "scoreDecimal": "0.842779659868580615591271597646",
+    "exactRational": {
+      "numerator": "7467259030701813869739730211166225298027652489304375443581010163149153437228159306762267726029670194888697704273164057355823112360018062855667878677027709276696065953004943987720266315230953455410883",
+      "denominator": "8860274382827684373426110524043993283228053047698953524152136784089094997182778051879727134858536985101946476314074081005564061157704101990052816823160393668320260609150049071187435095675724245271026"
+    }
+  },
+  {
+    "id": "beiyi-degree32-variable-retained-pair",
+    "track": "critical-line",
+    "scoreDecimal": "0.842781516021700000000000000000",
+    "exactRational": {
+      "numerator": "8427815160217",
+      "denominator": "10000000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-bui-heath-brown",
+    "track": "critical-line",
+    "scoreDecimal": "0.850881905915655942879413670176",
+    "exactRational": {
+      "numerator": "142844914183271838785035521346505078433005235250696131382749896706763610613543817536842488633550231381119",
+      "denominator": "167878659999888875382189217818946569202353145861770144550217596982294595321962505449011440000000000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-bui-heath-brown-deg40",
+    "track": "critical-line",
+    "scoreDecimal": "0.850881905915655942916451493668",
+    "exactRational": {
+      "numerator": "850881905915655942916451493668659468971332872739",
+      "denominator": "1000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "devine-tight85-triple-v3",
+    "track": "critical-line",
+    "scoreDecimal": "0.850882288023788639030117227291",
+    "exactRational": {
+      "numerator": "73216584199827098997597266626355724063694669973252932845657514188639301327206972288620297379187220494791775643660010013860126958184187908281106159015209757749062614941647888437329120716666277123844625",
+      "denominator": "86047841435124734854483561644542246018586771148041303052829283597647906130991473339111626737126536418248179143794123276825917493652060410995233911993443002036767292955532782966539308288030192117918458"
+    }
+  },
+  {
+    "id": "devine-tight85-triple-v4",
+    "track": "critical-line",
+    "scoreDecimal": "0.850882289605668152186329891563",
+    "exactRational": {
+      "numerator": "13318569195267288883873127770007763137212526739562466613995751477362405648113973911430664352303317404550227346312774523063161352410605527565068449810349067368872313140034261879805379692362531602876327",
+      "denominator": "15652657668359310082046798314058258252643352848035924451000025042717592575835587321077976284348633989926441002601088277684979897699094469661995764674055565394097640089757117439068110394165884177738023"
+    }
+  },
+  {
+    "id": "knausgard-rh-reflected-bhb-78",
+    "track": "critical-line",
+    "scoreDecimal": "0.853900000000000000000000000000",
+    "exactRational": {
+      "numerator": "8539",
+      "denominator": "10000"
+    }
+  },
+  {
+    "id": "beiyi-reflected-moment-t055",
+    "track": "critical-line",
+    "scoreDecimal": "0.853908450890000000000000000000",
+    "exactRational": {
+      "numerator": "85390845089",
+      "denominator": "100000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-reflected-kernel-8542",
+    "track": "critical-line",
+    "scoreDecimal": "0.854225000000000000000000000000",
+    "exactRational": {
+      "numerator": "854225",
+      "denominator": "1000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-two-prime-855366",
+    "track": "critical-line",
+    "scoreDecimal": "0.855366277780000000000000000000",
+    "exactRational": {
+      "numerator": "85536627778",
+      "denominator": "100000000000"
+    }
+  },
+  {
+    "id": "devine-xu-joint-certificate-855579",
+    "track": "critical-line",
+    "scoreDecimal": "0.855579914687000000000000000000",
+    "exactRational": {
+      "numerator": "855579914687",
+      "denominator": "1000000000000"
+    }
+  },
+  {
+    "id": "devine-xu-joint-856103644552",
+    "track": "critical-line",
+    "scoreDecimal": "0.856103644552642822754559076251",
+    "exactRational": {
+      "numerator": "7813244785503676610628919500940653455714411",
+      "denominator": "9126517373473500000000000000000000000000000"
+    }
+  },
+  {
+    "id": "devine-simple-zeros-opening",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.712798808469567774037445962478",
+    "exactRational": {
+      "numerator": "7127988084695677740374459624784369347858974492211694521760654840900887",
+      "denominator": "10000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "beiyi-devine-xu-detector-856103644555",
+    "track": "critical-line",
+    "scoreDecimal": "0.856103644555737350950000000000",
+    "exactRational": {
+      "numerator": "17122072891114747019",
+      "denominator": "20000000000000000000"
+    }
+  },
+  {
+    "id": "novarax-xu-reoptimized-eight",
+    "track": "critical-line",
+    "scoreDecimal": "0.856402019055571541854627336806",
+    "exactRational": {
+      "numerator": "85640201905557154185462733680664079111989355705117781384288176474682649",
+      "denominator": "100000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "devine-xu-eight-856402733275",
+    "track": "critical-line",
+    "scoreDecimal": "0.856402733275146327193606974739",
+    "exactRational": {
+      "numerator": "10705034165939329089920087184242818147364170242614870592127365618929537",
+      "denominator": "12500000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "novarax-simple-zeros-eight-detectors",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.712918883868218240659320879622",
+    "exactRational": {
+      "numerator": "35645944193410912032966043981136179041832239",
+      "denominator": "50000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "beiyi-devine-eight-ow-residual",
+    "track": "critical-line",
+    "scoreDecimal": "0.856402733275147704351156250932",
+    "exactRational": {
+      "numerator": "10705034165939346304389453136657127022804770416143658590701205618929537",
+      "denominator": "12500000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-localised-85669",
+    "track": "critical-line",
+    "scoreDecimal": "0.856690000000000000000000000000",
+    "exactRational": {
+      "numerator": "85669",
+      "denominator": "100000"
+    }
+  },
+  {
+    "id": "knausgard-rh-localised-simple-71338",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.713380000000000000000000000000",
+    "exactRational": {
+      "numerator": "71338",
+      "denominator": "100000"
+    }
+  },
+  {
+    "id": "beiyi-knausgard-localised-36",
+    "track": "critical-line",
+    "scoreDecimal": "0.856696714615244876640000000000",
+    "exactRational": {
+      "numerator": "85669671461524487664",
+      "denominator": "100000000000000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-distinct-zeros-beyond-6-7",
+    "track": "critical-line",
+    "scoreDecimal": "0.857300000000000000000000000000",
+    "exactRational": {
+      "numerator": "8573",
+      "denominator": "10000"
+    }
+  },
+  {
+    "id": "knausgard-rh-hat16-simple-7146",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.714600000000000000000000000000",
+    "exactRational": {
+      "numerator": "7146",
+      "denominator": "10000"
+    }
+  },
+  {
+    "id": "novarax-simple-zeros-knausgard-refined",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.714600126884000000000000000000",
+    "exactRational": {
+      "numerator": "178650031721",
+      "denominator": "250000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-hat16-simple-714626",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.714626000000000000000000000000",
+    "exactRational": {
+      "numerator": "714626",
+      "denominator": "1000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-hat16-distinct-857313",
+    "track": "critical-line",
+    "scoreDecimal": "0.857313000000000000000000000000",
+    "exactRational": {
+      "numerator": "857313",
+      "denominator": "1000000"
+    }
+  },
+  {
+    "id": "charlie-taylor-distinctbound",
+    "track": "critical-line",
+    "scoreDecimal": "0.857320000000000000000000000000",
+    "exactRational": {
+      "numerator": "85732",
+      "denominator": "100000"
+    }
+  },
+  {
+    "id": "novarax-seven-taper-distinct-0312",
+    "track": "critical-line",
+    "scoreDecimal": "0.857320017230322660000000000000",
+    "exactRational": {
+      "numerator": "42866000861516133",
+      "denominator": "50000000000000000"
+    }
+  },
+  {
+    "id": "hat16-7taper-mixed-simple-714646",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.714646000000000000000000000000",
+    "exactRational": {
+      "numerator": "714646",
+      "denominator": "1000000"
+    }
+  },
+  {
+    "id": "hat16-7taper-mixed-distinct-857323",
+    "track": "critical-line",
+    "scoreDecimal": "0.857323000000000000000000000000",
+    "exactRational": {
+      "numerator": "857323",
+      "denominator": "1000000"
+    }
+  },
+  {
+    "id": "charlie-taylor-boundzeta",
+    "track": "critical-line",
+    "scoreDecimal": "0.857324092982999895000000000000",
+    "exactRational": {
+      "numerator": "171464818596599979",
+      "denominator": "200000000000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-iv16-distinct",
+    "track": "critical-line",
+    "scoreDecimal": "0.857362000000000000000000000000",
+    "exactRational": {
+      "numerator": "857362000000000",
+      "denominator": "1000000000000000"
+    }
+  },
+  {
+    "id": "typh-rh-hat16-b2full-turbo-distinct-857384",
+    "track": "critical-line",
+    "scoreDecimal": "0.857384000000000000000000000000",
+    "exactRational": {
+      "numerator": "857384",
+      "denominator": "1000000"
+    }
+  },
+  {
+    "id": "typh-rh-hat16-b2full-turbo-simple-714768",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.714768000000000000000000000000",
+    "exactRational": {
+      "numerator": "714768",
+      "denominator": "1000000"
+    }
+  },
+  {
+    "id": "bei-yi-typh384-im12",
+    "track": "critical-line",
+    "scoreDecimal": "0.857384121145832979800000000000",
+    "exactRational": {
+      "numerator": "8573841211458329798",
+      "denominator": "10000000000000000000"
+    }
+  },
+  {
+    "id": "typh-rh-hat16-b2full-turbo-distinct-857393",
+    "track": "critical-line",
+    "scoreDecimal": "0.857393000000000000000000000000",
+    "exactRational": {
+      "numerator": "857393",
+      "denominator": "1000000"
+    }
+  },
+  {
+    "id": "typh-rh-hat16-b2full-turbo-simple-714786",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.714786000000000000000000000000",
+    "exactRational": {
+      "numerator": "714786",
+      "denominator": "1000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-ivstva16-distinct",
+    "track": "critical-line",
+    "scoreDecimal": "0.857427000000000000000000000000",
+    "exactRational": {
+      "numerator": "857427000000000",
+      "denominator": "1000000000000000"
+    }
+  },
+  {
+    "id": "typh-rh-ivstva16-feng13-simple-7149180",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.714918038400000000000000000000",
+    "exactRational": {
+      "numerator": "7149180384",
+      "denominator": "10000000000"
+    }
+  },
+  {
+    "id": "typh-rh-ivstva16-feng13-distinct-8574590",
+    "track": "critical-line",
+    "scoreDecimal": "0.857459019200000000000000000000",
+    "exactRational": {
+      "numerator": "8574590192",
+      "denominator": "10000000000"
+    }
+  },
+  {
+    "id": "typh-rh-ivstva16-feng13-distinct-8574767",
+    "track": "critical-line",
+    "scoreDecimal": "0.857476771800000000000000000000",
+    "exactRational": {
+      "numerator": "8574767718",
+      "denominator": "10000000000"
+    }
+  },
+  {
+    "id": "typh-rh-ivstva16-feng13-simple-7149535",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.714953543600000000000000000000",
+    "exactRational": {
+      "numerator": "7149535436",
+      "denominator": "10000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-titan20-distinct",
+    "track": "critical-line",
+    "scoreDecimal": "0.857506646000000000000000000000",
+    "exactRational": {
+      "numerator": "857506646000000",
+      "denominator": "1000000000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-titan20-simple",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715013292000000000000000000000",
+    "exactRational": {
+      "numerator": "715013292000000",
+      "denominator": "1000000000000000"
+    }
+  },
+  {
+    "id": "novarax-titan20-rerounded-factors",
+    "track": "critical-line",
+    "scoreDecimal": "0.857507252917251000000000000000",
+    "exactRational": {
+      "numerator": "857507252917251",
+      "denominator": "1000000000000000"
+    }
+  },
+  {
+    "id": "novarax-titan20-simple-rerounded-factors",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715014505834502000000000000000",
+    "exactRational": {
+      "numerator": "715014505834502",
+      "denominator": "1000000000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-marked9m-compact-distinct",
+    "track": "critical-line",
+    "scoreDecimal": "0.857560454520031000000000000000",
+    "exactRational": {
+      "numerator": "857560454520031",
+      "denominator": "1000000000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-marked9m-simple",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715120909040062000000000000000",
+    "exactRational": {
+      "numerator": "715120909040062",
+      "denominator": "1000000000000000"
+    }
+  },
+  {
+    "id": "yi-liu-r87c-k24-s33-f200-simple",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715123501694364390263081910867",
+    "exactRational": {
+      "numerator": "46479908431389501596579898557924448052570171456378960315749243618020642151197110122694760121910225313888012280918146786165860644225460392429415151795917625761965996882280808971526725732031760156460704",
+      "denominator": "64995638265646712206839199608341927681204314573169022356007325534018700426381677292333744100702692263764047836733574398195764407497456162895288827585497047401811554855454504155983219758754479842642093"
+    }
+  },
+  {
+    "id": "yi-liu-r87c-k24-s33-f200-distinct",
+    "track": "critical-line",
+    "scoreDecimal": "0.857561750847182195131540955433",
+    "exactRational": {
+      "numerator": "54092001652512406729753237518753662494685797947416143921995577471154541391019255041214288380813111176442353299894758857036899269209981588193733768828933557404115591162769237136663321535455195639328752",
+      "denominator": "63076509183245534468691594652207849847286315942551259498009760593934087002419914650491788232947292103627990975014635013553312531413754675967829518622029006039966923308376802361948967648482512165963109"
+    }
+  },
+  {
+    "id": "distinct-shared-gram-k24-r146-v2",
+    "track": "critical-line",
+    "scoreDecimal": "0.857561769825000000000000000000",
+    "exactRational": {
+      "numerator": "34302470793",
+      "denominator": "40000000000"
+    }
+  },
+  {
+    "id": "sharp-dyads-ii-d24-simple",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715123568805200000000000000000",
+    "exactRational": {
+      "numerator": "7151235688052",
+      "denominator": "10000000000000"
+    }
+  },
+  {
+    "id": "beiyi-k24-terminal-t067",
+    "track": "critical-line",
+    "scoreDecimal": "0.857561769825329860000364272865",
+    "exactRational": {
+      "numerator": "8575617698253298600003642728651046062997",
+      "denominator": "10000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "sharp-dyads-ii-d24-distinct-v2",
+    "track": "critical-line",
+    "scoreDecimal": "0.857561784402600000000000000000",
+    "exactRational": {
+      "numerator": "17151235688052",
+      "denominator": "20000000000000"
+    }
+  },
+  {
+    "id": "beiyi-k24-shared-midpoint-t069-fast",
+    "track": "critical-line",
+    "scoreDecimal": "0.857561793725601518626065185956",
+    "exactRational": {
+      "numerator": "8575617937256015186260651859561136352871",
+      "denominator": "10000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "novarax-z4265-critical-line",
+    "track": "critical-line",
+    "scoreDecimal": "0.857561793727643441510741584976",
+    "exactRational": {
+      "numerator": "8575617937276434415107415849767897248071",
+      "denominator": "10000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "novarax-z4265-simple-zeros-v2",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715123587455286883021483169953",
+    "exactRational": {
+      "numerator": "3575617937276434415107415849767897248071",
+      "denominator": "5000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "sharp-dyads-iii-d24-projected-distinct-v8",
+    "track": "critical-line",
+    "scoreDecimal": "0.857561803107500000000000000000",
+    "exactRational": {
+      "numerator": "17151236062150",
+      "denominator": "20000000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-wave2-stva217-k30-s33-simple",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715237848945398758872469859074",
+    "exactRational": {
+      "numerator": "715237848945398758872469859074851529257181649751564780628059009836068003088153511245413828809734732660765588809562544099575780001239880889163195377665958452200643042416708744276184246789269896580115",
+      "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "knausgard-rh-wave2-stva217-k30-s33-distinct-v16",
+    "track": "critical-line",
+    "scoreDecimal": "0.857618924472699379436234929537",
+    "exactRational": {
+      "numerator": "1715237848945398758872469859074851529257181649751564780628059009836068003088153511245413828809734732660765588809562544099575780001239880889163195377665958452200643042416708744276184246789269896580115",
+      "denominator": "2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "distinct-k30-dual-gram-midpoint-v2",
+    "track": "critical-line",
+    "scoreDecimal": "0.857623861287117307643346045400",
+    "exactRational": {
+      "numerator": "70629893994439751886904387929477797674654850529390499966169289768454674888971664098314400250092801833895392658541840159251076993574922180908591295947591714797366621581493511278518842710954483978642219",
+      "denominator": "82355327530694848491634200120788273747083317175480411615212378941552622217141016078893488320455767709202677566428322390988432938707361675305777154330844713422568183591247599810552421312731061356037547"
+    }
+  },
+  {
+    "id": "simple-k30-dual-gram-midpoint-v2",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715247722574234615286692090801",
+    "exactRational": {
+      "numerator": "58904460458184655282174575738167321602226383883300588317126200595356727560802312117735312179729835958588107750655357927513721048442482686511405437564338716172165059571739422746485264109177906601246891",
+      "denominator": "82355327530694848491634200120788273747083317175480411615212378941552622217141016078893488320455767709202677566428322390988432938707361675305777154330844713422568183591247599810552421312731061356037547"
+    }
+  },
+  {
+    "id": "sharp-dyads-iv-k30-gram-refit-distinct-v4",
+    "track": "critical-line",
+    "scoreDecimal": "0.857623900489354523464031851187",
+    "exactRational": {
+      "numerator": "8545988992728954108061758377",
+      "denominator": "9964728114331549447519364024"
+    }
+  },
+  {
+    "id": "sharp-dyads-iv-k30-gram-refit-simple-v4",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715247800978709046928063702375",
+    "exactRational": {
+      "numerator": "3563624935563179384302076365",
+      "denominator": "4982364057165774723759682012"
+    }
+  },
+  {
+    "id": "distinct-moment-227-v1",
+    "track": "critical-line",
+    "scoreDecimal": "0.857624121708822232077509968906",
+    "exactRational": {
+      "numerator": "18605873377424185156045535613614784321595007601644894482336490969729961199202739854701821877400623513828636494675146642060435449655121554996579764990460625672077406089187170840902507417419846480088763",
+      "denominator": "21694671251027604732801543065726889166127801846122616114570352105753953367703888593711007813936435156096674014594872941543481706624404117839296827197081481943752103175574439481462870879877067022399346"
+    }
+  },
+  {
+    "id": "simple-moment-227-v1",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715248243417644464155019937813",
+    "exactRational": {
+      "numerator": "7758537751910382789644764080751339738531106678583586425051314916852984515350795557846317970432405935780299487377710171288694596342919496076931351391919884700201354501399951100171071977481312968889090",
+      "denominator": "10847335625513802366400771532863444583063900923061308057285176052876976683851944296855503906968217578048337007297436470771740853312202058919648413598540740971876051587787219740731435439938533511199673"
+    }
+  },
+  {
+    "id": "sharp-dyads-v-227-joint-distinct-v1",
+    "track": "critical-line",
+    "scoreDecimal": "0.857624147742943331384498050316",
+    "exactRational": {
+      "numerator": "4126346795945817187300790414719139425413",
+      "denominator": "4811369650452766683435213522284036039876"
+    }
+  },
+  {
+    "id": "knausgard-rh-two-level-hats-distinct",
+    "track": "critical-line",
+    "scoreDecimal": "0.857631523789201264383098549573",
+    "exactRational": {
+      "numerator": "1715263047578402528766197099146024979166081416523177939392991674858008987810862399121212613971675967930570988683880348851362377674594620855753591078662963681398451147139276989495380311310197093179562",
+      "denominator": "2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "sharp-dyads-v-227-joint-simple-v2",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715248295485886662768996100632",
+    "exactRational": {
+      "numerator": "1720661970719433845583183653577121405475",
+      "denominator": "2405684825226383341717606761142018019938"
+    }
+  },
+  {
+    "id": "batchelor-ig-227-simple-v1",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715248295586608815081200000000",
+    "exactRational": {
+      "numerator": "1788120738966522037703",
+      "denominator": "2500000000000000000000"
+    }
+  },
+  {
+    "id": "sharp-dyads-vi-237-spectral-simple-v1",
+    "track": "simple-zeros",
+    "scoreDecimal": "0.715265165819727456871173685743",
+    "exactRational": {
+      "numerator": "357632582909863728435586842871841555426139266225000999359501162821629178839327400211465986056023714709470644146849474979541344428822866598697570467956057704838295052971759443045252567648613752732793",
+      "denominator": "500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "sharp-dyads-vi-237-spectral-distinct-v3",
+    "track": "critical-line",
+    "scoreDecimal": "0.857632582909863728435586842871",
+    "exactRational": {
+      "numerator": "1715265165819727456871173685743683110852278532450001998719002325643258357678654800422931972112047429418941288293698949959082688857645733197395140935912115409676590105943518886090505135297227505465586",
+      "denominator": "2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  }
+]

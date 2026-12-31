@@ -1,0 +1,380 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=23pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{132F40}
+\definecolor{teal}{HTML}{06635C}
+\definecolor{muted}{HTML}{49616A}
+\definecolor{rulecol}{HTML}{B4CCC9}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,
+pdfauthor={Neil Thomson},pdftitle={Sharp Dyads VI. Spectral Gram corrections for distinct and simple zeros of the Riemann zeta-function},
+pdfsubject={Prime-Pair Research Programme, preprint v1.0, 31 December 2026},
+pdfkeywords={analytic number theory, zero multiplicity, Riemann zeta-function, formal verification, Lean}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{muted}\small\sffamily SHARP DYADS VI\enspace / \enspace PREPRINT v1.0}
+\fancyhead[R]{\color{muted}\small\sffamily NEIL THOMSON}
+\fancyfoot[L]{\color{muted}\small\sffamily Prime-Pair Research Programme}
+\fancyfoot[C]{\color{muted}\small\sffamily 31 December 2026}
+\fancyfoot[R]{\color{muted}\small\sffamily \thepage\enspace / \enspace\pageref*{last}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulecol}\leaders\hrule height .45pt\hfill}}
+\newcommand{\sect}[2]{\phantomsection\pdfbookmark[1]{#1. #2}{sec#1}\par
+{\color{ink}\fontsize{16}{19}\selectfont\bfseries\textcolor{teal}{#1}\quad #2\par}\vspace{2pt}}
+\newcommand{\subh}[1]{\par\smallskip{\color{teal}\bfseries #1}\par\nobreak}
+\newcommand{\code}[1]{\ifmmode\mathtt{#1}\else{\small\ttfamily #1}\fi}
+\newcommand{\lbl}[1]{\textcolor{teal}{\sffamily\small\bfseries #1}}
+\newcommand{\tabhead}[1]{{\small\sffamily\bfseries\color{muted}#1}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\E}{\mathcal E_T}
+\newcommand{\scaleT}{\mathcal D(T)}
+\newcommand{\site}[2]{\href{https://www.riemannzeta.fun/submissions/#1}{#2}}
+\newcommand{\gh}[2]{\href{https://github.com/josusanmartin/riemann/#1}{#2}}
+\newcommand{\refitem}[2]{\par\noindent\hangindent=2.15em\hangafter=1\makebox[2.15em][l]{\textcolor{teal}{[#1]}}#2\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.8pt}\setlength{\emergencystretch}{1.4em}
+\linespread{1.093}\raggedbottom
+\renewcommand{\arraystretch}{1.16}
+\begin{document}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\F}{\mathcal F}
+\newcommand{\mc}[1]{\mathcal{#1}}
+\newcommand{\trans}{^{\mathsf T}}
+\newcommand{\pos}{\succeq 0}
+\newcommand{\fin}{\hfill\(\square\)}
+\newcommand{\pzero}{D_{\!0}}
+\newcommand{\bb}{\mathbf{1}}
+\newcommand{\cur}{\textsc{vi}}
+\newcommand{\dstar}{d_{\!*}}
+\newcommand{\src}[1]{\textcolor{muted}{\small\sffamily #1}}
+\newcommand{\low}[1]{\raisebox{0pt}[0pt][0pt]{#1}}
+\pdfbookmark[0]{Sharp Dyads VI}{title}
+{\color{teal}\sffamily\bfseries\large Sharp Dyads VI\par}
+{\color{ink}\fontsize{20}{23.5}\selectfont\bfseries
+Spectral Gram corrections for distinct and\\simple zeros of the Riemann zeta-function\par}
+\vspace{2pt}
+{\large Neil Thomson}\hfill{\sffamily\small\color{muted}Preprint for specialist review}\par
+\vspace{3pt}{\color{teal}\hrule height 1pt}\vspace{5pt}
+{\small\textbf{Abstract.}
+We obtain lower limiting proportions of at least $85.763258290986372843\%$ for distinct zeros on the critical line and $71.526516581972745687\%$ for simple zeros, on both $(T,2T]$ and $(0,T]$. We retain Knausg{\aa}rd's 237 coordinates and 25 derivative detectors. The sign representation of the group of order two isolates a discrepancy between two multiplicity classes. We lift it to a symmetric matrix on 70 coordinates, then fit two coupled Gram factors by a weighted spectral decomposition. Exact evaluation of 39,903 terms shows that the residual penalty falls by $85.04\%$, more than offsetting a small decrease in the value before penalties. The simple bound follows by counting multiplicities. The analytic argument uses the Riemann hypothesis. Lean and nanoda checked both submissions with the challenge's compact proof of that hypothesis linked into each export.\par}
+\medskip
+\sect{1}{The two bounds}
+For $I=(a,b]$ let $\Omega(I)$ be the set of zeros $\rho=\beta+i\gamma$ of $\zeta$ with $0<\beta<1$ and $\gamma\in I$. Write $m_\rho$ for the order of vanishing and put
+\[
+ N(I)=\sum_{\rho\in\Omega(I)}m_\rho,\quad
+ \pzero(I)=\#\{\rho\in\Omega(I):\beta=\tfrac12\},\quad
+ S(I)=\#\{\rho\in\Omega(I):m_\rho=1\}.
+\]
+Thus $\pzero$ counts locations once, and $S$ counts simple zeros throughout the strip. A double zero on the line contributes $(2,1,0)$. The denominator in each proportion is $N$.
+
+\textbf{Theorem 1.} \emph{With the Riemann hypothesis (RH) as the analytic input, for each of $I_T=(T,2T]$ and $I_T=(0,T]$ one has}
+\begin{equation}
+ \liminf_{T\to\infty}\frac{\pzero(I_T)}{N(I_T)}\ge d,\qquad
+ \liminf_{T\to\infty}\frac{S(I_T)}{N(I_T)}\ge s=2d-1 .
+ \label{main}
+\end{equation}
+\emph{Here $d=0.8576325829098637284355868\ldots$ and $s=0.7152651658197274568711736\ldots$ are the exact rationals specified in Section 6.} In each inequality any positive loss is permitted for all sufficiently large real $T$. The proof gives no effective starting height.
+
+\subh{What changes in the certificate}
+The preceding two-level construction [2] gives $85.763152378920126438\ldots\%$ for the distinct proportion. The increase is $0.000105912066246405\ldots$ percentage points. Four factors change. The height weights, prime coordinates, windows and detector family are inherited. The earlier work [3,4] developed residual estimates, coupled Gram fits and the multiplicity transfer. Here the new step is to separate the two multiple-class residuals before solving the coupled problem. The improvement comes from making three expansions agree more closely on their common monomials.
+
+Sections 2--3 set out the analytic reduction. Sections 4--7 construct and evaluate the finite witness. Section 8 recovers the two sharp counts and proves the transfer. Section 9 specifies how the formal proofs supply RH and what the two verification records establish.
+\newpage
+\sect{2}{The inherited moment problem}
+Write $\scaleT=T\log T/(2\pi)$ and $u_n=\log n/\log T$. For an admissible smooth non-negative height majorant $h\ge1$ on $[1,2]$, set $H=\int_{\RR}h(x)\,dx$ and
+\[
+ \E(f)=\frac{1}{H\scaleT}\sum_\rho m_\rho h(\gamma/T) f(\rho).
+\]
+The sum runs over non-trivial zero locations. The weights in the argument can be chosen with $H$ arbitrarily close to one from above. The total mass satisfies $\E(1)=1+o(1)$ [2]. Since $\E(1/m_\rho)$ weights each location once, a lower bound for it controls the loss due to repeated zeros.
+
+\subh{Coordinates and windows}
+The two-level basis of Knausg{\aa}rd [2] contains 237 coordinates $v_i$ including the constant. They are polynomials in short Dirichlet sums. For instance, a one-variable weight $\sigma$ supported on $[0,\ell]$ gives the letter
+\[
+ J_\sigma(z)=\frac{1}{\psi\log T}\sum_{n\le T^{\psi\ell}}
+       \Lambda(n)\sigma(u_n/\psi)n^{-z},\qquad 0<\psi<1 .
+\]
+Products of letters are called words. The basis also uses symmetric sums over prime tuples. The source forms the coordinates from 247 raw words. Its 48 letters comprise eight earlier weights, 19 coarse hats, one window-derived letter and 20 fine hats. The latter have profiles $(1-|40u-j|)_+$ for odd $j$ from 1 to 39. Local positivity uses 40 step windows of widths $j/40$, $1\le j\le40$, together with the distinguished window $g_0$. This accounts for the 41 window indices in the formal programme.
+
+To see the two scales, put $h_{n,j}(u)=(1-|nu-j|)_+$ for interior knots. A coarse hat with centre $j/20$ has the exact refinement
+\[
+ h_{20,j}=\tfrac12 h_{40,2j-1}+h_{40,2j}+\tfrac12 h_{40,2j+1}.
+\]
+The identity follows by matching the piecewise linear functions at the fine knots. Adding the odd fine hats therefore supplies the missing half-step resolution wherever the corresponding coarse hats are present. The basis and its change of coordinates stay fixed in VI.
+
+\subh{Why the derivative detectors select simple zeros}
+Let $0<\theta<1/2$. With $\mu$ the M\"obius function, the 25 detectors have the form
+\begin{equation}
+ f_\alpha(z)=\frac{\zeta'(z)}{\log T}\sum_{k\le T^\theta}\mu(k)\,p_\alpha(u_k)\,
+             w_\alpha(k)\,k^{-z}. \label{detectors}
+\end{equation}
+For the six ordinary detectors $p=(1-u/\theta)^j$, $1\le j\le6$, and $w=1$. The marked detectors use $p=(\theta-u)^j$. Nine use $w=-\sum_{p\mid k}u_p^c$ with $1\le j\le3$, $2\le c\le4$. Ten use $w=\sum_{p,q\mid k,\ p\ne q}u_p^c u_q^e$ over ordered pairs of distinct primes. The triples $(j,c,e)$ are
+\[
+ (2,2,2),\ (1,2,2),\ (1,2,3),\ (1,3,3),\ (1,2,5),\
+ (1,2,6),\ (1,3,5),\ (1,2,4),\ (1,3,4),\ (1,4,4).
+\]
+At a multiple zero every $f_\alpha$ vanishes. Let $D,L,O$ denote the limiting real Gram matrices for $f$ against $f$, $f$ against $v$, and $v$ against $v$, respectively. The inner product is the limit of $\E(\Re(x\overline y))$. Matrix dimensions are $25\times25$, $25\times237$ and $237\times237$. The limits here and the local positivity estimate on the next page are the inherited analytic inputs to the calculation [2,6,7].
+\newpage
+\sect{3}{From positive forms to a finite bound}
+Partition the zeros into classes $1,2,3$ according as $m=1$, $m=2$, or $m\ge3$. Let $\chi_j$ denote their indicators. Then $1/m\ge\chi_1+\chi_2/2$. Take $\theta$ sufficiently close to $1/2$ that $D$ is invertible. For $x\in\RR^{237}$ and $B=D^{-1}L$, completing the square gives
+\[
+ \chi_1 |x\trans v|^2\ \ge\
+ 2\Re\bigl((x\trans v)\overline{(Bx)\trans f}\bigr)-|(Bx)\trans f|^2 .
+\]
+On the multiple classes the right side vanishes. Its limiting mean is $x\trans P x$, with $P=L\trans D^{-1}L$. Summing over the columns of the simple-class factor $X$ gives the contribution $\mathcal T=\tr(PXX\trans)$.
+
+\subh{Local positivity and the endpoint}
+For window functions $g_j$ put $C_{jk}=\int g_j\overline{g_k}$, $q_j=\int g_j$ and
+$\phi_{jk}(u)=\psi^{-1}\int g_j(x)\overline{g_k(x-u/\psi)}\,dx$.
+Writing $J_{jk}=\sum_{n\le T^\psi}\Lambda(n)\phi_{jk}(u_n)n^{-z}/\log T$, the local matrix for class $r$ is
+\[
+        \psi^{-1}C-J-J^*-rqq^* .
+\]
+In the explicit formula the central zero contributes $mqq^*$. Removing $rqq^*$ leaves a non-negative central term on that class. The mixed local estimate in [2] gives a non-negative lower limiting mean after restriction by $\chi_r$ and contraction against the permitted positive forms in the words. This is an averaged assertion. The finite expansion replaces $\psi^{-1}C$ by $C$ and pays an error bounded by $(\psi^{-1}-1)$ times a bounded factor involving the window Gram norm and the fixed forms.
+
+The moment estimates hold for interior $(\theta,\psi)$. Continuity of the resulting bound, with $\det D(1/2)\ne0$, gives every smaller value as $(\theta,\psi)\to(1/2,1)$ from within. The window error tends to zero. All matrices below denote these endpoint values. No uniform error estimate at the boundary is required.
+
+\subh{The residual identity}
+The other ordinary Gram blocks are sums of squares of the form
+\[
+ \chi_j\biggl|\sum_i u_i v_{l_i}\overline{v_{r_i}}\biggr|^2 ,
+\]
+where a multi-index denotes a product of factors. These terms are pointwise non-negative. The local blocks use the window matrix above in place of a scalar square. The same shared factor enters the expansions for classes 2 and 3. Two further factors can be changed independently, one for each of those classes.
+
+A key $t=\{A,C'\}$ indexes $\Re(v_A\overline{v_{C'}})$, with $v_A$ a monomial in the coordinate factors. Write $\iota_j(t)$ for its class-restricted mean, or a formal variable with that label. Subtracting the positive blocks from the objective $\iota_1(0)+\iota_2(0)/2$ leaves three coefficient lists $a,b,c$. Here $0$ denotes the constant key. For the simple block we subtract the mean of $\chi_1\|X\trans v\|^2$ less its guaranteed contribution $\mathcal T$. The resulting constant term is $+\mathcal T$. For a key with known total moment $O_t$ the remaining terms satisfy
+\begin{equation}
+ a_t\iota_1+b_t\iota_2+c_t\iota_3
+ =c_t O_t+c_t\Bigl(\sum_j\iota_j-O_t\Bigr)
+ +(a_t-c_t)\iota_1+(b_t-c_t)\iota_2 . \label{pivot}
+\end{equation}
+Each $\iota_j$ on the right refers to $t$. Only the sum requires a known signed limit. The two differences control the loss in the bound.
+\newpage
+\sect{4}{The sign component of the residual}
+Let $\mc S$ consist of the $237\cdot238/2=28,203$ coordinate pairs with known signed moments. A further set $\mc U$ of 11,700 keys has only absolute bounds in this calculation. For each key, $B_t$ bounds the upper limiting absolute mean on any class. Indeed one can regroup the factors in the absolute product into two sides and apply Cauchy--Schwarz. A side with no direct second moment can itself be split and bounded using fourth moments. The source checks the admissible lengths and rounds the norm bounds upwards.
+
+With $\mathcal A=\sum_{t\in\mc S}c_tO_t$, the value before rounding the score is
+\begin{align}
+ \dstar&=\mathcal T+\mathcal A-E,\label{objective}\\
+ E&=\sum_{t\in\mc S}B_t\bigl(|a_t-c_t|+|b_t-c_t|\bigr)
+   +\sum_{t\in\mc U}B_t\bigl(|a_t|+|b_t|+|c_t|\bigr).\label{penalty}
+\end{align}
+Indeed the middle term of \eqref{pivot} tends to zero in the endpoint calculation. Bounding the remaining terms from below gives \eqref{objective}. For unsigned keys all three coefficients are charged. The identity is finite, so the argument needs no separate limit for each class mean. In the formal identity \code{Programme.Verified} the constant $\beta$ is $\mathcal T+\mathcal A$. The inequality required of a rational candidate is $d\le\beta-E$.
+
+\subh{Why the difference is worth correcting}
+Let the generator $\tau$ of $C_2$ interchange $(b,c)$. The projectors $(I\pm\tau)/2$ give $(u,u)$ and $(v,-v)$, where $u=(b+c)/2$ and $v=(b-c)/2$. The action is on coefficients. It imposes no symmetry between the zeros of multiplicity two and those of higher multiplicity.
+
+\textbf{Lemma 2.} \emph{At fixed $a,u$, ideal removal of $v$ cannot decrease the contribution of a key to $\mathcal A-E$.} For a signed key the change is
+\[
+ vO+B\bigl(|a-u+v|-|a-u|+2|v|\bigr)\ge (B-|O|)|v|\ge0 .
+\]
+For an unsigned key the saving is $2B(|v|-|u|)_+$, by $|u+v|+|u-v|=2\max(|u|,|v|)$. \fin
+
+\subh{Lifting a discrepancy to a Gram matrix}
+A row $i$ of either 70-row factor has monomial label $(l_i,r_i)$, representing $v_{l_i}\overline{v_{r_i}}$. Define $\pi(i,j)=\{l_i+r_j,r_i+l_j\}$ and $(\F M)_t=\sum_{\pi(i,j)=t}M_{ij}$. For $n_t=\#\pi^{-1}(t)>0$, the symmetric lift of $\delta=b-c$ is
+\begin{equation}
+        A_{ij}=\delta_{\pi(i,j)}/n_{\pi(i,j)} .\label{lift}
+\end{equation}
+This is the unique minimum Frobenius norm lift. On each fibre, $\sum M_{ij}^2\ge\delta_t^2/n_t$, with equality exactly at constant entries. The 4,900 ordered pairs give 1,246 keys, of which 997 are signed. Six labels have one preimage, 123 have two, 1,072 have four and 45 have eight. Thus dividing every off-diagonal entry by two, as for the ordinary coordinates, would overcorrect many labels.
+
+A split $A=UU\trans-VV\trans$ allows the two positive pieces to be appended to \code{Z2} and \code{Z3}. Subtracting their folded Grams cancels $b-c$ on the covered keys before rounding. This generally moves $u$ as well, so Lemma 2 alone cannot predict the gain.
+\newpage
+\sect{5}{The coupled spectral problem}
+Let $X_0$ be the old simple factor \code{Y1M}. In common coordinate order the shared factor \code{m2} has ordinary rows $N_0$ and 26 further rows $C_0$ involving conjugates. After the sign update write $b',c'$ for the two multiple-class residuals. Changing \code{m2} subtracts the same coefficients from both, preserving their difference. The remaining task is to bring $a$ close to $c'$ while retaining the projected trace.
+
+\subh{Separating the conjugate rows}
+Set $S_0=C_0C_0\trans=RR\trans$, $J_0=C_0N_0\trans$ and $F\trans=R^{-1}J_0$, with $R$ lower triangular. A block with ordinary rows $F$ and conjugate rows $R$ reproduces both products. To control rounding, write $[\,\cdot\,]$ for nearest rounding to $2^{-32}\mathbb Z$ and take $r=0.004$. Use
+\begin{align*}
+ R_1&=[\sqrt{1-r^2}\,R], &F_1&=[\sqrt{1-r^2}\,F],\\
+ R_2&=[rR], &F_2\trans&=[R_2^{-1}(J_0-R_1F_1\trans)] .
+\end{align*}
+Put $H=[F_1\ F_2]$, $K=[R_1\ R_2]$. The new shared factor is $\left(\begin{smallmatrix} H&Z\\ K&0\end{smallmatrix}\right)$. Let $\Delta$ be the fold of $KK\trans-S_0$ plus twice the cross-block fold of $KH\trans-J_0$, using the appropriate labels in each block. This retains the small errors made in both products.
+
+\subh{A difference of two positive matrices}
+Write $\mc L$ for the lift \eqref{lift} on the 237 ordinary coordinates. Here it leaves the diagonal fixed and halves each off-diagonal coefficient. Equality of the new simple and third residuals on $\mc S$ is equivalent to
+\begin{equation}
+ XX\trans-ZZ\trans=G,\quad
+ G=\mc L(a-c'+\Delta)+X_0X_0\trans+HH\trans-N_0N_0\trans .\label{gap}
+\end{equation}
+In fact the simple residual loses the fold of $XX\trans-X_0X_0\trans$, while the third loses $\Delta$ and the fold of $HH\trans+ZZ\trans-N_0N_0\trans$. With \eqref{gap} imposed, the signed penalty is fixed, since the shared correction cancels in $b'-c'$. The unsigned penalty is also fixed because the free ordinary block folds only to signed keys. The variable part of \eqref{objective} is
+\[
+ \tr(PXX\trans)-\tr(OZZ\trans)=\tr(PG)-\tr(WZZ\trans),\qquad W=O-P .
+\]
+
+\textbf{Lemma 3.} \emph{For $W=R_w R_w\trans\succ0$, the minimum of $\tr(WZZ\trans)$ under \eqref{gap}, with unrestricted real factors, is the sum of the absolute negative eigenvalues of $R_w\trans G R_w$.} Here $R_w$ is a Cholesky factor. Diagonalise $R_w\trans G R_w=U\Lambda U\trans$. Compressing the transformed equality to the negative eigenspace shows that the squared norm of $R_w\trans Z$ there is at least that sum. Equality is attained by
+\[
+ X=R_w^{-\mathsf T}U_+\Lambda_+^{1/2},\qquad
+ Z=R_w^{-\mathsf T}U_-(-\Lambda_-)^{1/2},
+\]
+with the subscripts selecting strictly positive and strictly negative eigenvalues. More explicitly, if $\Pi_-$ is the negative spectral projector, then
+\[
+ \|R_w\trans Z\|_F^2\ge\|\Pi_-R_w\trans Z\|_F^2
+ =\|\Pi_-R_w\trans X\|_F^2+\sum_{\lambda_i<0}|\lambda_i|.
+\]
+The displayed factors attain the lower bound because their transformed columns lie in the designated eigenspaces. \fin
+\newpage
+\sect{6}{From real factors to an exact rational}
+For the lift in Section 4 the split of Lemma 3 uses $W_{\rm sign}=\operatorname{diag}(B_{\pi(i,i)}^{-1/2})$. It contributes 47 new columns to \code{Z2} and 23 to \code{Z3}. For \eqref{gap} the first split uses $W=O-P$ with a cap of 104 columns of each sign. A pivoted QR factorisation of the transpose rotates columns before rounding. Row norms raised to the power $0.3$ determine the scaling for pivot selection. Undoing the row permutation and scaling preserves the Gram matrix in exact arithmetic.
+
+If the rounded first factors are $X_1,Z_1$, split $G-X_1X_1\trans+Z_1Z_1\trans$ with weight $W+0.1\operatorname{diag}(B_{ii})$, where $B_{ii}$ refers to the ordinary diagonal key. The respective caps are 133 and 80. The second rotation uses exponent $0.6$. The second split retains 121 and 80 columns. Concatenation and zero padding give the following dimensions.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\tabhead{Factor} &\tabhead{Rows}&\tabhead{Stored columns, old / VI}&\tabhead{Non-zero columns, old / VI}\\
+\midrule
+\code{Y1M} &237&237 / 237&84 / 225\\
+\code{m2} &263&100 / 236&100 / 236\\
+\code{Z2} &70&34 / 81&34 / 81\\
+\code{Z3} &70&60 / 83&60 / 83\\
+\bottomrule
+\end{tabular*}
+\end{center}
+A column count need not equal matrix rank. Rank caps and rounding break the exact real decomposition. The final evaluation uses the residuals of the stored factors themselves.
+
+\subh{An integer check on the weight}
+As a separate check on Lemma 3, let $A=\lfloor 2^{52}W\rfloor$ entrywise. The accompanying integer lower triangular matrix $R_*$ has positive diagonal. For $Q=R_* A R_*\trans$, direct multiplication gives
+\[
+ \min_i\bigl(Q_{ii}-\textstyle\sum_{j\ne i}|Q_{ij}|\bigr)>1.26\cdot10^{30}.
+\]
+The omitted part has maximum absolute row sum at most
+$\max_i\|(R_*)_{i,:}\|_1\sum_j\|(R_*)_{j,:}\|_1<5.63\cdot10^{22}$.
+Thus $2^{52}R_*WR_*\trans$ is symmetric, strictly diagonally dominant with positive diagonal, proving $W\succ0$. This check concerns the search method. The ranked proof uses the final factors directly.
+
+\subh{Exact score}
+Put $q=2\cdot10^{198}$. The stored numerator is $\lfloor q\dstar\rfloor=2p$. Reading the following groups consecutively from left to right and then down gives the 198 digits of $p$.
+\begin{center}
+{\small\ttfamily
+85763258290 98637284355 86842871841 55542613926 62250009993 59501162821\\
+62917883932 74002114659 86056023714 70947064414 68494749795 41344428822\\
+86659869757 04679560577 04838295052 97175944304 52525676486 13752732793}
+\end{center}
+Hence $d=p/10^{198}$ and $s=(2p-10^{198})/10^{198}$. The exact difference $\dstar-d$ is positive and approximately $5.149683\cdot10^{-200}$. The long decimal records a rational certificate, with no implication about a finite sample of zeros.
+\newpage
+\sect{7}{Where the gain occurs}
+The arithmetic reader expands the two-level source [2] and the common VI certificate [6,7]. It recomputes the 11 block outputs used 14 times across the three classes, including the shared blocks, and adds the constant-row corrections. Let $U=2^{52}\,\code{S}$ and $D_1=2^{64}\,\code{QD}\,\code{QL}^2$ in the source notation. The three integer witnesses give
+\[
+ \dstar=\frac{\code{trLit}}{D_1}+\frac{\code{bpLit}}{U\,\code{QO}}
+                    -\frac{\code{eiLit}}{2^{104}U}.
+\]
+Here \code{QD}, \code{QL} and \code{QO} scale $D^{-1}$, $L$ and $O$. Entries below are rounded proportions.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+\tabhead{Contribution}&\tabhead{Knausg{\aa}rd [2]}&\tabhead{Sharp Dyads VI}\\
+\midrule
+Projected trace $\mathcal T$&0.151479941415916&0.151479895516467\\
+Signed term $\mathcal A$&0.706152851916031&0.706152877340846\\
+$\sum_{\mc S}B_t|a_t-c_t|$&$9.529913860\cdot10^{-7}$&$4.504526775\cdot10^{-10}$\\
+$\sum_{\mc S}B_t|b_t-c_t|$&$1.154034300\cdot10^{-7}$&$1.325030588\cdot10^{-11}$\\
+Unsigned penalty&$2.011479304\cdot10^{-7}$&$1.894837459\cdot10^{-7}$\\
+Total $E$&$1.269542746\cdot10^{-6}$&$1.899474489\cdot10^{-7}$\\
+\midrule
+$\dstar$&0.857631523789201&0.857632582909864\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The unpenalised value falls by $2.04746\cdot10^{-8}$. The penalty falls by $1.07960\cdot10^{-6}$, giving a net increase of $1.05912\cdot10^{-6}$. The unsigned terms now account for more than $99.7\%$ of $E$.
+
+\subh{Sixteen fixed-factor tests}
+The table gives $10^6$ times the change in $\dstar$ from [2]. Each row and column names the factors replaced by their VI versions. Every other factor retains its original value.
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\tabhead{Main factors}&\tabhead{Neither}&\tabhead{Z2 only}&\tabhead{Z3 only}&\tabhead{Z2 and Z3}\\
+\midrule
+Neither & 0.000000 & 0.026939 & 0.091224 & 0.142870\\
+\code{Y1M} only & $-6318.954934$ & $-6318.927994$ & $-6318.881433$ & $-6318.829788$\\
+\code{m2} only & $-6318.883988$ & $-6318.857049$ & $-6318.824226$ & $-6318.772580$\\
+Both & 0.851512 & 0.878452 & 1.007475 & 1.059121\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Replacing either main factor alone leaves a large mismatch in \eqref{gap}. Both together improve the score even without the two new sign factors.
+
+\subh{Refitting after changing the support}
+Re-solving the coupled problem with sign supports of size $0,28,53,70$ gives simple percentages $71.526491732181$, $71.526499896766$, $71.526504759606$ and $71.526516581973$. The 28-row choice uses rows 0--26 and 69, the 53-row choice uses 0--52. The supports differ in membership as well as size. Full support adds $0.000024849792$ percentage points over the refitted zero-support case. This comparison and the fixed-factor tests answer different questions.
+\newpage
+\sect{8}{Recovering both sharp counts}
+\subh{From the weighted deficit to a sharp interval}
+Let $D_{\rm all}(I)=\#\Omega(I)$. In chunk 31, \code{cert\_check}, \code{cert\_finalOK} and \code{moment16} supply the checked data for \code{distinct16\_verified}. The theorem \code{verification\_lemma} then applies the analytic inputs to that finite programme at $\kappa=d$. To see how this supplies a bound on a sharp interval, first fix a small loss and take interior parameters from Section 3. The positive forms and \eqref{penalty} bound the normalised mean of $1/m$ from below by $d$ up to this loss and a vanishing error. Subtract from $\E(1)=1+o(1)$ and let the mass $H$ of the majorant approach one. In the quantifiers of \code{DistinctBound}, for every $\eta>0$ there exists an admissible $h$ such that for all sufficiently large $T$,
+\begin{equation}
+ \sum_\rho (m_\rho-1)h(\gamma/T)\le(1-d+\eta)\scaleT . \label{deficit}
+\end{equation}
+The left side dominates $N(T,2T)-D_{\rm all}(T,2T)$, where $(a,b)$ in count arguments denotes $(a,b]$. This use of a majorant works because every term of the deficit is non-negative. By the Riemann--von Mangoldt asymptotic, $\scaleT\le(1+\eta)N(T,2T)$ eventually. Given $d'<d$, choose $\eta>0$ so that $(1-d+\eta)(1+\eta)\le1-d'$. It follows that $D_{\rm all}(T,2T)\ge d'N(T,2T)$. RH identifies $D_{\rm all}$ with $\pzero$.
+
+For the cumulative interval, take $d'=d-\varepsilon/2$ and sum the dyadic estimates over $(T/2^{j+1},T/2^j]$ while the lower endpoint exceeds the fixed threshold. The remaining bounded interval contributes $O_\varepsilon(1)$ zeros. Division by $N(0,T)\to\infty$ absorbs this loss into the remaining $\varepsilon/2$. Half-open intervals ensure additivity at every joint endpoint.
+
+\subh{Exact transfer and its slack}
+At every zero, $2\le m+\bb_{\{m=1\}}$. Summing and retaining the exact excess gives
+\begin{equation}
+ N(I)+S(I)-2\pzero(I)
+ =2\bigl(D_{\rm all}(I)-\pzero(I)\bigr)
+  +\sum_{\substack{\rho\in\Omega(I)\\m_\rho\ge3}}(m_\rho-2)\ge0 . \label{slack}
+\end{equation}
+This inequality needs no RH. For either family of intervals the distinct estimate at loss $\varepsilon/2$ therefore gives
+\[
+ S(I_T)\ge 2\pzero(I_T)-N(I_T)\ge(2d-1-\varepsilon)N(I_T).
+\]
+This proves Theorem 1. Equality $s=2d-1$ relates the two certified constants. It asserts no equality of actual zero proportions. Under RH, all the slack in \eqref{slack} comes from zeros of multiplicity at least three. \fin
+
+\subh{Two different comparisons}
+The Simple improvement depends on the reference value. Let $d_0$ denote the distinct bound in [2] and $s_0$ the preceding Simple record [5]. The difference decomposes exactly as
+\[
+ s-s_0=2(d-d_0)+(2d_0-1-s_0).
+\]
+The prior Simple record was $71.52482955866088150812\%$. The increase over it is about $0.001687023311864179$ percentage points. The transfer from [2] alone gives approximately $71.526304757840253\%$. VI adds $0.0002118241324928105$ points on that basis, exactly twice the distinct gain before display rounding. The rest of the apparent Simple improvement was already implicit in [2].
+\newpage
+\sect{9}{What the two kernels checked}
+The two public entries [6,7] have the same decoder and all 32 packed command chunks agree byte for byte. Of these, 27 expanded text chunks also match [2]. The differences are the bound, the block widths and the three integer witnesses, alongside separate changes to the packed data. 
+
+The published Simple entry of 30 December precedes Distinct. Chunk 31 proves \code{Distinct67.record} from the internal bound with RH as an explicit argument. Distinct selects the two conclusions directly. Simple uses \code{ThirdMoment.two\_N0star\_le} as in Section 8. Inferring the distinct bound by reversing the simple inequality would be invalid.
+
+For each track the wrapper proves \code{candidate\_strict\_improvement} against its own incumbent. The declarations \code{candidate\_critical\_line\_bound} and its \code{\_cumulative} counterpart have the form
+\[
+ \forall\varepsilon>0\ \exists T_0\in\RR\ \forall T\ge T_0,\qquad
+       (\kappa-\varepsilon)N(I_T)\le C(I_T),
+\]
+with $(\kappa,C)=(d,\code{N0star})$ or $(s,\code{Nsimple})$ in the notation of [1]. In particular the simple statement uses the strip count. Both entries ranked first in the 30 December ledger snapshot [8].
+
+\subh{RH in the source and in the linked proof}
+RH enters twice. The declaration \code{inputsM\_of\_RH} supplies moment and local positivity results. Later \code{record\_of\_bound} identifies the distinct count with the critical-line count. The version of Mathlib in [9] says that a zero of its zeta function away from $1$ and the negative even integers has real part $1/2$. This covers the strip used in Section 1.
+
+During compilation the interface declares \code{RiemannFoundation.alpogeRH} as an axiom. This explains its appearance in the early diagnostics. For export, the verifier links the theorem given by \code{New.zeta\_zeros\_on\_line New.grh} [9,10]. It checks \code{riemannHypothesis} and the three candidate declarations against the reference. The verifier allows only \code{propext}, \code{Classical.choice} and \code{Quot.sound} as axioms. Thus no open RH premise remains in the checked results. Sutherland [11] reports separate checks of the pinned foundation. The argument here relies on that external theorem and provides no independent proof of RH. Kernel acceptance and the wider mathematical assessment of that theorem are separate questions.
+
+\subh{Verification on 30 December 2026}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\tabhead{Entry}&\tabhead{Attested UTC}&\tabhead{Compile}&\tabhead{Export}&\tabhead{Compare and replay}&\tabhead{Sum}\\
+\midrule
+Simple v1&11:17:50.933&2,642&485&5,944&9,071\\
+Distinct v3&17:06:03.903&2,656&411&6,310&9,377\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Both logs record a 28\,GiB memory retry using the archived source. The nanoda 0.4.32 checker checked 231,031 and 231,030 declarations respectively, and the Lean 4.35.0 kernel accepted both. Durations are in seconds on the successful workers. Both totals exceed the 9,000-second design target and fall below the 10,800-second limit in force at admission. The logs omit the retry start and exit timestamps. The sums exclude prior attempts and queueing, and cannot establish exact elapsed verification times.
+\newpage
+\sect{10}{Reproduction and sources}
+The review package contains both accepted Lean sources, their manifests, logs and attestations, the two-level predecessor, and the numerical readers. The guide gives commands for the offline calculation and the separate formal replay. The offline check reconstructs the detector inverse, trace, event costs, exact fractions and all 16 fixed-factor tests. The optional floating-point refit reproduced the four integer factors in the recorded environment. Different eigensolvers can choose different orthogonal bases before rounding.
+
+The numerical searches considered finitely many widths, weights and rotations. Lemma 3 establishes a minimum only for the unrestricted real split with a fixed matrix difference. The integer weight check and the intermediate comparisons in Section 7 are auxiliary calculations. The ranked checks certify the two endpoint theorems. They establish neither a global optimum nor the way a future refit will behave.
+
+\subh{Primary sources and attribution}
+{\small\setlength{\parskip}{4.8pt}
+\refitem{1}{Anthropic. \href{https://github.com/anthropics/formal-math/blob/3635e74826a4c1fcece7d1cd2b6fa75e43a00510/Zeta23/Statement.lean}{\emph{Zeta23}, definition of the counts and the interval statements}. Revision \code{3635e748}. The dyadic-to-cumulative argument uses the zero-count asymptotic and additivity.}
+\refitem{2}{K. M. Knausg{\aa}rd. \gh{tree/6c5798669c947e9f76fda4c888e5a3658e4a00c4/submissions/knausgard-rh-two-level-hats-distinct}{\emph{Two-level hats, 237 coordinates and 25 detectors}}. Distinct submission, December 2026. Source of the analytic programme, marked moments, local windows, certificate data and proof checker used here.}
+\refitem{3}{N. Thomson. \href{https://pealie.github.io/sharp-dyads-iii/}{\emph{Sharp Dyads III. A 24-detector bound for distinct and simple zeros of the Riemann zeta-function}}. Prime-Pair Research Programme, 26 December 2026. Previous residual comparisons and the detector method of Y. Liu.}
+\refitem{4}{N. Thomson. \site{sharp-dyads-iv-k30-gram-refit-simple-v4}{\emph{Sharp Dyads IV}, Simple v4} and \gh{tree/d74cc960392d747c492478afd127b29eadbaaeb0/submissions/sharp-dyads-v-227-joint-simple-v2}{\emph{Sharp Dyads V}, Simple v2}. Earlier multiplicity transfer and joint fits on 217 and 227 coordinates, drawing on S. de la Cerda and K. M. Knausg{\aa}rd.}
+\refitem{5}{MurrayBatchelor. \gh{tree/bb0ea2905800969565c179947869c7ea44aad84a/submissions/batchelor-ig-227-simple-v1}{\emph{Integer refit of the 227-coordinate Simple certificate}}. The previous Simple entry retained the shared factor from \emph{Sharp Dyads V}.}
+\refitem{6}{N. Thomson. \gh{tree/a545e400a14305011b19200045590c793b67bea0/submissions/sharp-dyads-vi-237-spectral-simple-v1}{\emph{Sharp Dyads VI}, Simple v1}. Lean source, manifest, log and \site{sharp-dyads-vi-237-spectral-simple-v1}{verified result}, 30 December 2026.}
+\refitem{7}{N. Thomson. \gh{tree/222a5d06e95349dfbb8b32cd2529d58686d801a9/submissions/sharp-dyads-vi-237-spectral-distinct-v3}{\emph{Sharp Dyads VI}, Distinct v3}. Lean source, manifest, log and \site{sharp-dyads-vi-237-spectral-distinct-v3}{verified result}, 30 December 2026.}
+\refitem{8}{Riemann zeta function challenge. \gh{blob/42ea8c34bbaa0e20ec3214ca61a929232210907e/data/records.json}{Historical record ledger}, revision \code{42ea8c34}. \href{https://www.riemannzeta.fun/methodology}{Verification methodology}.}
+\refitem{9}{Mathlib. \href{https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/LSeries/RiemannZeta.lean\#L185-L186}{Definition of \code{RiemannHypothesis}}. Challenge \gh{blob/222a5d06e95349dfbb8b32cd2529d58686d801a9/challenge/templates/Main.lean}{compilation interface} and \gh{blob/222a5d06e95349dfbb8b32cd2529d58686d801a9/boat/compact/Main.lean}{linked implementation}.}
+\refitem{10}{\href{https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact}{\emph{GRH for Dirichlet L-functions, in Lean 4}}, compact edition, revision \code{72fead10}. The repository credits the earlier work of L. Alp\"oge with Claude.}
+\refitem{11}{A. V. Sutherland. \href{https://math.mit.edu/~drew/shortgrh/}{\emph{Verification files for the shorter Lean proof of RH and of GRH for Dirichlet L-functions}}. Independent checks of the foundation, 24 December 2026.}
+}
+\subh{Authorship and assistance}
+{\small Neil Thomson directed the Prime-Pair Research Programme. OpenAI ChatGPT and Codex assisted with the mathematics, numerical search, formalisation, arithmetic checks and writing. The submission records identify N Thomson (@Pealie), OpenAI GPT-6 and Codex.\par}
+\label{last}
+\end{document}

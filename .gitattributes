@@ -1,0 +1,4 @@
+# The proofs include raw control characters. Preserve all evidence byte for byte.
+* -text
+evidence/**/Solution.lean binary
+*.pdf binary
